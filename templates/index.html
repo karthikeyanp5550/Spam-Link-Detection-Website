@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spam Link Detection</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🛡️ Spam Link Detection</h1>
+
+    <p>Paste your link below</p>
+
+    <form method="POST">
+
+        <input
+            type="text"
+            name="link"
+            placeholder="https://example.com"
+            required
+        >
+
+        <button type="submit">
+            Check Link
+        </button>
+
+    </form>
+
+    {% if result == "SAFE" %}
+
+    <div class="result safe">
+        🟢 SAFE LINK
+        <br><br>
+        <small>Confidence: {{ confidence }}%</small>
+    </div>
+
+    {% elif result == "SPAM" %}
+
+    <div class="result spam">
+        🔴 SPAM LINK
+        <br><br>
+        <small>Confidence: {{ confidence }}%</small>
+    </div>
+
+    {% endif %}
+
+</div>
+
+</body>
+</html>
