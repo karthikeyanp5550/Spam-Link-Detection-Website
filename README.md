@@ -179,7 +179,7 @@ gunicorn
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Spam-Link-Detection-Website.git
+https://github.com/karthikeyanp5550/Spam-Link-Detection-Website.git
 ```
 
 ### 2. Open the Project
